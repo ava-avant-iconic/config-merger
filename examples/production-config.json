@@ -1,0 +1,29 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "ssl": {
+      "enabled": true,
+      "cert": "/etc/ssl/certs/app.crt",
+      "key": "/etc/ssl/private/app.key"
+    }
+  },
+  "database": {
+    "host": "prod-db.example.com",
+    "port": 5432,
+    "name": "myapp_prod",
+    "pool": {
+      "min": 10,
+      "max": 50
+    }
+  },
+  "logging": {
+    "level": "warn"
+  },
+  "features": {
+    "analytics": true
+  },
+  "allowedOrigins": [
+    "https://app.example.com"
+  ]
+}

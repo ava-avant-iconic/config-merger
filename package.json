@@ -1,0 +1,29 @@
+{
+  "name": "config-merger",
+  "version": "1.0.0",
+  "description": "Deep config merging from multiple sources with precedence rules and schema validation",
+  "main": "src/index.js",
+  "bin": {
+    "config-merger": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "test:watch": "node --test --watch test/**/*.test.js"
+  },
+  "keywords": [
+    "config",
+    "merge",
+    "deep",
+    "precedence",
+    "schema"
+  ],
+  "author": "AVA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avant-iconic/config-merger.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

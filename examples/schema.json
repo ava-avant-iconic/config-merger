@@ -1,0 +1,96 @@
+{
+  "name": {
+    "required": true,
+    "type": "string"
+  },
+  "version": {
+    "required": true,
+    "type": "string",
+    "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "server": {
+    "required": true,
+    "properties": {
+      "host": {
+        "required": true,
+        "type": "string"
+      },
+      "port": {
+        "required": true,
+        "type": "number",
+        "min": 1,
+        "max": 65535
+      },
+      "ssl": {
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          },
+          "cert": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "database": {
+    "required": true,
+    "properties": {
+      "host": {
+        "required": true,
+        "type": "string"
+      },
+      "port": {
+        "required": true,
+        "type": "number"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "pool": {
+        "properties": {
+          "min": {
+            "type": "number",
+            "min": 0
+          },
+          "max": {
+            "type": "number",
+            "min": 1
+          }
+        }
+      }
+    }
+  },
+  "logging": {
+    "properties": {
+      "level": {
+        "type": "string",
+        "enum": ["debug", "info", "warn", "error"]
+      },
+      "format": {
+        "type": "string",
+        "enum": ["json", "text"]
+      }
+    }
+  },
+  "features": {
+    "properties": {
+      "auth": {
+        "type": "boolean"
+      },
+      "cache": {
+        "type": "boolean"
+      },
+      "analytics": {
+        "type": "boolean"
+      }
+    }
+  },
+  "allowedOrigins": {
+    "type": "object"
+  }
+}
